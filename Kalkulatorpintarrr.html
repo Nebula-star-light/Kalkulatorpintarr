@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Kalkulator Pintar By: Nebula imuppp</title>
+  <style>
+    body {
+      background: #0f0f0f;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding-top: 60px;
+    }
+
+    h1 {
+      color: #ff3b3b;
+      margin-bottom: 5px;
+    }
+
+    p {
+      color: #aaa;
+      margin-top: 0;
+    }
+
+    input {
+      width: 100px;
+      padding: 10px;
+      margin: 5px;
+      font-size: 16px;
+      text-align: center;
+      border-radius: 6px;
+      border: none;
+    }
+
+    button {
+      margin-top: 15px;
+      padding: 10px 25px;
+      font-size: 16px;
+      background: #ff3b3b;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #ff0000;
+    }
+
+    #hasil {
+      margin-top: 30px;
+      font-size: 18px;
+      color: #ffdada;
+      font-weight: bold;
+      min-height: 50px;
+    }
+
+    footer {
+      margin-top: 50px;
+      font-size: 12px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Kalkulator Pintar</h1>
+  <p><i>By: Nebula imuppp</i></p>
+
+  <input type="number" id="angka1" placeholder="Angka 1">
+  +
+  <input type="number" id="angka2" placeholder="Angka 2">
+
+  <br>
+  <button onclick="hitung()">Hitung</button>
+
+  <div id="hasil"></div>
+
+  <footer>
+    ⚠️ Kalkulator ini jujur tanpa basa-basi.
+  </footer>
+
+  <script>
+    function hitung() {
+      const a = document.getElementById("angka1").value;
+      const b = document.getElementById("angka2").value;
+
+      if (a === "" || b === "") {
+        document.getElementById("hasil").innerText =
+          "Masukin angkanya dulu. Jangan males mikir.";
+        return;
+      }
+
+      const sindiran = [
+        "Berapa pun hasilnya, hidupmu tetap berantakan.",
+        "Angkanya nambah, tapi kualitas diri tidak.",
+        "Ngitung doang bisa, ngatur hidup enggak.",
+        "Kalkulator ini pintar, kamu cuma nekan tombol.",
+        "Hasilnya tidak penting, toh kamu jarang konsisten.",
+        "Tambah angka terus, tapi gak pernah berkembang.",
+        "Kamu rajin ngitung, sayang malas berusaha.",
+        "Kalau hidup bisa di-reset kayak kalkulator, kamu pasti udah pencet ulang.",
+        "Angkanya masuk akal, pilihan hidupmu tidak.",
+        "Hasilnya ada, masa depanmu belum tentu.",
+        "Ngitung cepat, berubah lambat.",
+        "Kalkulator ini kerja, kamu cuma berharap.",
+        "Tambah angka ≠ tambah prestasi.",
+        "Logika jalan, niat tidur.",
+        "Kamu fokus angka, lupa tanggung jawab.",
+        "Hasilnya disembunyikan, kayak potensimu yang gak pernah keluar.",
+        "Kalkulator ini lebih konsisten dari kamu.",
+        "Angkanya patuh, kamu tidak.",
+        "Tambah angka gampang, memperbaiki diri susah.",
+        "Kamu berharap hasil besar, tapi usahanya kecil.",
+        "Kalkulator tidak menilai, tapi realita iya.",
+        "Angka bisa dijumlahkan, kepercayaan orang ke kamu tidak.",
+        "Kamu hebat mulai, lemah menyelesaikan.",
+        "Ngitung hari sukses, tapi tidak pernah mulai.",
+        "Angka bisa salah, keputusanmu sering.",
+        "Tambah angka tiap hari, alasan juga.",
+        "Kalkulator ini tidak capek, orang di sekitarmu iya.",
+        "Hasilnya ada, tapi maknanya kosong.",
+        "Kamu tahu caranya, tapi tidak melakukannya.",
+        "Angkanya naik, komitmen turun.",
+        "Kalkulator ini jujur, kamu sering menunda.",
+        "Ngitung cepat, berubah kapan?",
+        "Hasilnya random, hidupmu terencana?",
+        "Angka kecil masih bisa tumbuh, kamu enggak yakin.",
+        "Tambah angka tanpa arah sama aja nol.",
+        "Kamu mencari hasil instan, lupa proses.",
+        "Kalkulator ini pintar tanpa emosi, kamu emosional tanpa arah.",
+        "Angka patuh rumus, kamu tidak patuh tujuan.",
+        "Tambah angka tidak menyelesaikan masalah hidupmu.",
+        "Hasilnya ada, tapi kamu tidak siap menerimanya."
+      ];
+
+      const randomSindiran =
+        sindiran[Math.floor(Math.random() * sindiran.length)];
+
+      document.getElementById("hasil").innerText = randomSindiran;
+    }
+  </script>
+
+</body>
+</html>
